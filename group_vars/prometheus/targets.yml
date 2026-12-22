@@ -31,21 +31,6 @@ prometheus_targets:
         member: turboflakes
 
     - targets:
-        - https://195.144.22.130/statemint
-        - https://195.144.22.130/asset-hub-polkadot
-        - https://195.144.22.130/bridgehub-polkadot
-        - https://195.144.22.130/collectives-polkadot
-        - https://195.144.22.130/statemine
-        - https://195.144.22.130/asset-hub-kusama
-        - https://195.144.22.130/bridgehub-kusama
-        - https://195.144.22.130/coretime-kusama
-        - https://195.144.22.130/encointer-kusama
-        - https://195.144.22.130/people-kusama
-        - https://195.144.22.130/asset-hub-paseo
-      labels:
-        member: interweb
-
-    - targets:
         - https://192.96.202.175/statemint
         - https://192.96.202.175/asset-hub-polkadot
         - https://192.96.202.175/bridgehub-polkadot
@@ -181,13 +166,6 @@ prometheus_targets:
         member: turboflakes
 
     - targets:
-        - https://195.144.22.130/polkadot
-        - https://195.144.22.130/kusama
-        - https://195.144.22.130/paseo
-      labels:
-        member: interweb
-
-    - targets:
         - https://192.96.202.175/polkadot
         - https://192.96.202.175/kusama
         - https://192.96.202.175/paseo
@@ -254,11 +232,6 @@ prometheus_targets:
       labels:
         region: europe
         member: turboflakes
-    - targets:
-        - ibp-metrics.interweb-it.com
-      labels:
-        region: europe
-        member: interweb
     - targets:
         - prometheus.stake.plus:9090
       labels:
